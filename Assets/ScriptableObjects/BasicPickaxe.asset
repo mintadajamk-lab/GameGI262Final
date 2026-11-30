@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dadc7127290eab42bd3db22dac88343, type: 3}
+  m_Name: BasicPickaxe
+  m_EditorClassIdentifier: Assembly-CSharp::PickaxeItem
+  toolName: Stone Pickaxe
+  toolType: 2
+  tierLevel: 4
+  efficiency: 7
+  toolSprite: {fileID: -3035676660361644337, guid: 71d1d9dd03a9473449e7ddc260f5d7a0, type: 3}
+  spriteRotationOffset: -90
+  tierSprites:
+  - {fileID: 5337935515791830344, guid: 4ed38add3aeb04b43bfc5ddb64873b07, type: 3}
+  - {fileID: 8653733831197635783, guid: ceb833998b65d9f408bf7f47c73b3630, type: 3}
+  - {fileID: 3881918871421975115, guid: 6d038ca6f02a1c1419ef134642329926, type: 3}
+  - {fileID: -3035676660361644337, guid: 71d1d9dd03a9473449e7ddc260f5d7a0, type: 3}
